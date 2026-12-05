@@ -30,7 +30,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: j178/prek-action@7b101f8338a08d2bd6fdb3625e4e7692428763a3 # v3.1.1
+      - uses: j178/prek-action@ffc18817213fd6a7359ef0c4a8f3bcbc1590bee2 # v3.1.2
   gsv:
     name: Get Salt versions
     needs: should-run
@@ -41,7 +41,7 @@ jobs:
       salt-versions: ${{ steps.get-salt-versions.outputs.salt-versions }}
     steps:
       - id: get-salt-versions
-        uses: dafyddj/get-salt-versions@63560e8d9b966c1b2a6bddf85f9c292392c547c3 # v3.7.0
+        uses: dafyddj/get-salt-versions@e652e5b0dc7db35b65341bea6bd6f84d5476fa1f # v3.7.1
   run-test-workflow:
     name: Run `test` workflow
     needs:
